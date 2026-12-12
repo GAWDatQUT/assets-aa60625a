@@ -1,1 +1,1 @@
-{"run":"48968075738","url":"","port":"","health":"","restarts":0,"up":15173,"ts":1797089626,"status":"running","err":"2026-12-12 13:33:46,119 - root - ERROR - Error with model qwen/qwen3.8-27b using client <openai.AsyncOpenAI object at 0x7cf30d4d95b0>: Error code: 401 - Invalid API Key"}
+{"run":"48968075738","url":"","port":"","health":"","restarts":0,"up":15475,"ts":1797089928,"status":"running","err":"2026-12-12 13:33:46,119 - root - ERROR - Error with model qwen/qwen3.8-27b using client <openai.AsyncOpenAI object at 0x7cf30d4d95b0>: Error code: 401 - Invalid API Key"}

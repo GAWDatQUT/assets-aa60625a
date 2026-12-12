@@ -1,1 +1,1 @@
-{"run":"48968075738","url":"","port":"","health":"","restarts":0,"up":2196,"ts":1797076649,"status":"running","err":"2026-12-12 11:56:28,125 - root - ERROR - AI Sticker Emoji Error: Error code: 401 - Invalid API Key"}
+{"run":"48968075738","url":"","port":"","health":"","restarts":0,"up":2498,"ts":1797076951,"status":"running","err":"2026-12-12 12:00:14,667 - root - ERROR - Error with model openai/gpt-oss-120b using client <openai.AsyncOpenAI object at 0x7cf30d4d9480>: Error code: 401 - Invalid API Key"}

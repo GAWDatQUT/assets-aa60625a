@@ -1,1 +1,1 @@
-{"run":"48934759137","url":"","port":"","health":"","restarts":0,"up":3097,"ts":1797055333,"status":"running","err":"2026-12-12 05:54:30,069 - root - ERROR - Userinfo command error: 'NoneType' object has no attribute 'full_name'"}
+{"run":"48934759137","url":"","port":"","health":"","restarts":0,"up":3398,"ts":1797055634,"status":"running","err":"2026-12-12 05:54:30,069 - root - ERROR - Userinfo command error: 'NoneType' object has no attribute 'full_name'"}
